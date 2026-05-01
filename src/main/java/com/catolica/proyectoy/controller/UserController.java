@@ -40,4 +40,5 @@ public class UserController {
     public void deleteUser(@PathVariable int ci) {
         this.userService.deleteUser(ci);
     }
+
 }
